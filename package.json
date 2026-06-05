@@ -2,6 +2,6 @@
   "devDependencies": {
     "autoprefixer": "^10.5.0",
     "postcss": "^8.5.15",
-    "tailwind": "^4.0.0"
+    "tailwind": "^2.3.1"
   }
 }
